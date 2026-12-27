@@ -1,6 +1,6 @@
 # Terms of service
 
-Schedule manager, by Naalee's Test Labs. Effective 27 December 2026.
+Schedule manager, by Naalee's Test Labs. Effective 28 December 2026.
 
 ## Using the app
 By installing or using the app you agree to these terms. If you do not agree, uninstall it.
@@ -12,7 +12,7 @@ You may use the app for free on your own devices, and share the official, unchan
 You may not sell the app, change it, repackage it, reverse engineer it (except where the law allows), or pass it off as your own.
 
 ## Alarms
-Alarms are set in and rung by your phone's clock app. Android, battery saving, permissions, the clock app or a fault in this app can stop an alarm from being set or ringing. Keep a separate alarm for anything important, such as the start of a duty. Check your roster against your official one.
+Alarms are rung by your phone's clock app, or by this app if you choose that. Android, battery saving, permissions, restarting or turning off the phone, the clock app or a fault in this app can stop an alarm from being set or ringing. Keep a separate alarm for anything important, such as the start of a duty. Check your roster against your official one.
 
 ## Updates and changes
 Updates may add, change or remove features. Features added later may be paid. You will be told the price before buying anything.
