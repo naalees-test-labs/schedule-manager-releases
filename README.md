@@ -1,14 +1,11 @@
-# Schedule manager
+# Schedule manager beta
 
 Your duty roster, alarms, calendar and tasks in one place, for Android 12 and newer. By Naalee's Test Labs.
 
-**[Download the latest version](https://github.com/naalees-test-labs/schedule-manager-releases/releases/latest/download/schedule-manager.apk)**
+**[Download the beta](https://github.com/naalees-test-labs/schedule-manager-releases/releases/download/beta/schedule-manager-beta.apk)**
 
-- Set your duty cycle once and see it on the calendar
-- Link an alarm to a duty, and your phone's clock app rings it on those days
-- Updates arrive inside the app
-- No account and no ads
+It is a test version: keep a backup alarm for anything important. All features are subject to change. The full release is coming later.
 
-[Privacy policy](PRIVACY.md) · [Terms of service](TERMS.md) · [Licenses](LICENSES.md)
+[Beta terms](BETA-TERMS.md) · [Beta privacy policy](BETA-PRIVACY.md) · [Licenses](LICENSES.md)
 
 Contact: naaleestestlabs@gmail.com
